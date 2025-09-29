@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import './App.css';
 import {useContext,useEffect} from 'react'
 import Routing from './Router.jsx'
@@ -39,3 +40,17 @@ export default App;
 
 
 
+=======
+import { BrowserRouter as Router } from "react-router-dom";
+import Routing from "./Router";
+
+function App() {
+  return (
+    <Router>
+      <Routing />
+    </Router>
+  );
+}
+
+export default App;
+>>>>>>> b6c48a7cbe4b68e867afe123d393e75568feb8ac

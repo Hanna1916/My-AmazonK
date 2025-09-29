@@ -1,0 +1,97 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #232f3e; /* Amazon's deep blue */
+  padding: 5px 20px;
+  font-size: 13px;
+  line-height: 19px;
+  font-family: 'Arial', 'Helvetica', sans-serif;
+  overflow-x: auto;
+  white-space: nowrap;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+  position: sticky;  /* 🔹 stick in place */
+  top: 60px;         /* 🔹 adjust to match your main header height */
+  z-index: 999;      /* stays above content but under main header */
+}
+
+
+/* Left Section: Menu + All */
+.navbar__menu {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+}
+
+.navbar__menu:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  padding: 2px 5px;
+}
+
+/* Middle Links Section */
+.navbar__links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+.navbar__links a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;              /* space inside the box */
+  border-radius: 6px;              /* rounded corners like Amazon */
+  transition: background-color 0.3s ease, color 0.3s ease;
+  display: inline-block;
+}
+
+/* Hover effect */
+.navbar__links a:hover {
+  background-color: rgba(255, 255, 255, 0.2); /* subtle white highlight */
+  color: white;                               /* keep text color */
+}
+
+/* Right Promo Section */
+.navbar__promo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  background-color: #fbbc04; /* Amazon's yellow promo box */
+  color: black;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* Hide scrollbar for all browsers */
+.navbar::-webkit-scrollbar {
+  display: none;
+}
+
+.navbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Responsive: Mobile */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .navbar__links {
+    gap: 10px;
+    padding-left: 10px;
+  }
+
+  .navbar__menu span {
+    font-size: 12px;
+  }
+}
