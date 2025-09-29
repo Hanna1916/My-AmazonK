@@ -12,21 +12,21 @@ export const reducer = (state, action) => {
         (item) => item.id === action.item.id
       );
 
-     if (existingIndex >= 0) {
-       // Increase quantity and preserve all item fields
-       const updatedBasket = [...state.basket];
-       const existingItem = updatedBasket[existingIndex];
-       updatedBasket[existingIndex] = {
-         ...existingItem, // keep price, title, image, etc.
-         qty: existingItem.qty + 1, // increment qty
-       };
-       return { ...state, basket: updatedBasket };
-     } else {
-       return {
-         ...state,
-         basket: [...state.basket, { ...action.item, qty: 1 }],
-       };
-     }
+      if (existingIndex >= 0) {
+        // Increase quantity and preserve all item fields
+        const updatedBasket = [...state.basket];
+        const existingItem = updatedBasket[existingIndex];
+        updatedBasket[existingIndex] = {
+          ...existingItem, // keep price, title, image, etc.
+          qty: existingItem.qty + 1, // increment qty
+        };
+        return { ...state, basket: updatedBasket };
+      } else {
+        return {
+          ...state,
+          basket: [...state.basket, { ...action.item, qty: 1 }],
+        };
+      }
     case Type.INCREASE_QTY:
       return {
         ...state,

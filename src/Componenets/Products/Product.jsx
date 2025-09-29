@@ -15,7 +15,7 @@ function Product() {
 
   return (
     <section className={classes.productsContainer}>
-      {products?.map((singleProduct) => (
+      {products.map((singleProduct) => (
         <ProductCard product={singleProduct} key={singleProduct.id} />
       ))}
     </section>
